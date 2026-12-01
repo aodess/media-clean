@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to check if a photo or video has hidden AI metadata — Media Clean</title>
+<meta name="description" content="See what is hidden inside your file before posting: C2PA Content Credentials, XMP and IPTC notes about AI. Free ways to check on a phone and computer.">
+<link rel="canonical" href="__SITE__/blog/how-to-check-photo-video-metadata-ai">
+
+<meta property="og:type" content="website"><meta property="og:title" content="How to check if a photo or video has hidden AI metadata — Media Clean">
+<meta property="og:description" content="See what is hidden inside your file before posting: C2PA Content Credentials, XMP and IPTC notes about AI. Free ways to check on a phone and computer."><meta property="og:url" content="__SITE__/blog/how-to-check-photo-video-metadata-ai">
+<meta property="og:image" content="__SITE__/og.png"><meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#06122b">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to check if a photo or video has hidden AI metadata", "inLanguage": "en", "author": {"@type": "Organization", "name": "Media Clean"}, "datePublished": "2026-11-09", "mainEntityOfPage": "__SITE__/blog/how-to-check-photo-video-metadata-ai"}</script>
+<style>
+:root{--bg:#06122b;--card:#0d1f45;--text:#eaf1ff;--muted:#9bb0d6;--accent:#2fd6c0;--accent2:#3b82f6}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:radial-gradient(1200px 600px at 70% -10%,#12306e 0%,var(--bg) 60%);color:var(--text)}
+.wrap{max-width:860px;margin:0 auto;padding:24px 20px 64px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:8px 0 32px;font-weight:600}
+nav a{color:var(--muted);text-decoration:none;font-size:15px}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.1;margin:0 0 16px}
+h2{font-size:26px;margin:48px 0 16px}
+p.lead{font-size:20px;color:var(--muted);margin:0 0 28px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#04122a;font-weight:700;padding:16px 28px;border-radius:14px;text-decoration:none;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid #1c3466;border-radius:16px;padding:20px}
+.card b{display:block;color:var(--accent);font-size:15px;margin-bottom:6px}
+details{background:var(--card);border:1px solid #1c3466;border-radius:14px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--muted);margin:10px 0 0}
+footer{margin-top:56px;color:var(--muted);font-size:14px}
+footer a{color:var(--muted)}
+article p,article li{color:#cfdcf5}article h2{font-size:24px}article{max-width:720px}</style>
+</head>
+<body><div class="wrap"><nav><a href="/">✨ Media Clean</a></nav>
+<article><h1 style="font-size:clamp(26px,5vw,40px)">How to check if a photo or video has hidden AI metadata</h1>
+<p>Before you post, it helps to know what is hidden inside your photo or video. Many files carry a note that AI was used, and Instagram or TikTok can read it and add an “AI info” label. Here is how to look inside a file yourself.</p>
+<h2>What you are looking for</h2>
+<ul>
+<li>C2PA Content Credentials — a signed record of how the file was made or edited, often added by AI tools and editors.</li>
+<li>XMP and IPTC fields — for example “digital source type” set to trained algorithmic media, or the name of an AI tool.</li>
+<li>Software tags — the name of the app that last saved the file.</li>
+</ul>
+<h2>Check Content Credentials online</h2>
+<ul>
+<li>Open contentcredentials.org/verify in a browser and drop the file there. It is free and made by the Content Authenticity Initiative.</li>
+<li>If the file has C2PA, you will see who signed it and which tools were used, sometimes with a mention of AI.</li>
+<li>“No Content Credentials found” only means there is no C2PA; XMP or IPTC notes can still be inside.</li>
+</ul>
+<h2>Check on a computer</h2>
+<ul>
+<li>Windows: right-click the file → Properties → Details. You will see the program name and some descriptive fields.</li>
+<li>Mac: open the file in Preview → Tools → Show Inspector, then look at the EXIF and IPTC tabs.</li>
+<li>For a full list of every tag, the free command-line tool ExifTool shows C2PA, XMP and IPTC data in detail.</li>
+</ul>
+<h2>Check on a phone</h2>
+<ul>
+<li>iPhone: open the photo in Photos and swipe up or tap “i”. It shows the camera, date and the app that edited it, but not C2PA.</li>
+<li>Android: in Google Photos, swipe up on the photo for details; some edits show “Edited with AI tools” there.</li>
+<li>Phone viewers show only part of the data, so the online check above is more complete.</li>
+</ul>
+<h2>How to clean the file</h2>
+<ul>
+<li>Send the photo or video to <a href="https://t.me/AIMediaclean_bot?start=blog_en_checkmeta" style="color:var(--accent)">@AIMediaclean_bot</a> as a file, so Telegram does not compress it.</li>
+<li>The bot removes C2PA, XMP, IPTC and software tags and sends back a clean copy. You can check the copy again the same way.</li>
+<li>Tested: after cleaning, Instagram did not put the label on any of our photos or videos.</li>
+</ul>
+<h2>Good to know</h2>
+<ul>
+<li>Free, files up to 50 MB, HEIC supported, up to 4 files at once, 13 interface languages.</li>
+<li>Videos from a phone are not re-encoded, so quality and HDR stay the same.</li>
+<li>The bot does not remove visible watermarks or anything drawn into the image itself.</li>
+<li>If content was fully generated by AI, platform rules may ask you to disclose it yourself.</li>
+</ul>
+<p><a href="https://t.me/AIMediaclean_bot?start=blog_en_checkmeta" style="color:var(--accent)">Clean my file now →</a></p>
+<p style="margin-top:32px"><a class="btn" href="https://t.me/AIMediaclean_bot?start=blog_en_checkmeta">Open the bot in Telegram →</a></p></article>
+<footer><a href="/">Media Clean</a> · <a href="https://t.me/AIMediaclean_bot">@AIMediaclean_bot</a></footer></div></body></html>
