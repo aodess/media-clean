@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как проверить, есть ли в фото или видео скрытые ИИ-метаданные — Media Clean</title>
+<meta name="description" content="Что спрятано в файле перед публикацией: C2PA Content Credentials, пометки XMP и IPTC об ИИ. Бесплатные способы проверить на телефоне и компьютере.">
+<link rel="canonical" href="__SITE__/blog/kak-proverit-metadannye-foto-video-ii">
+
+<meta property="og:type" content="website"><meta property="og:title" content="Как проверить, есть ли в фото или видео скрытые ИИ-метаданные — Media Clean">
+<meta property="og:description" content="Что спрятано в файле перед публикацией: C2PA Content Credentials, пометки XMP и IPTC об ИИ. Бесплатные способы проверить на телефоне и компьютере."><meta property="og:url" content="__SITE__/blog/kak-proverit-metadannye-foto-video-ii">
+<meta property="og:image" content="__SITE__/og.png"><meta property="og:locale" content="ru">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#06122b">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Как проверить, есть ли в фото или видео скрытые ИИ-метаданные", "inLanguage": "ru", "author": {"@type": "Organization", "name": "Media Clean"}, "datePublished": "2026-11-09", "mainEntityOfPage": "__SITE__/blog/kak-proverit-metadannye-foto-video-ii"}</script>
+<style>
+:root{--bg:#06122b;--card:#0d1f45;--text:#eaf1ff;--muted:#9bb0d6;--accent:#2fd6c0;--accent2:#3b82f6}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:radial-gradient(1200px 600px at 70% -10%,#12306e 0%,var(--bg) 60%);color:var(--text)}
+.wrap{max-width:860px;margin:0 auto;padding:24px 20px 64px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:8px 0 32px;font-weight:600}
+nav a{color:var(--muted);text-decoration:none;font-size:15px}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.1;margin:0 0 16px}
+h2{font-size:26px;margin:48px 0 16px}
+p.lead{font-size:20px;color:var(--muted);margin:0 0 28px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#04122a;font-weight:700;padding:16px 28px;border-radius:14px;text-decoration:none;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid #1c3466;border-radius:16px;padding:20px}
+.card b{display:block;color:var(--accent);font-size:15px;margin-bottom:6px}
+details{background:var(--card);border:1px solid #1c3466;border-radius:14px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--muted);margin:10px 0 0}
+footer{margin-top:56px;color:var(--muted);font-size:14px}
+footer a{color:var(--muted)}
+article p,article li{color:#cfdcf5}article h2{font-size:24px}article{max-width:720px}</style>
+</head>
+<body><div class="wrap"><nav><a href="/ru/">✨ Media Clean</a></nav>
+<article><h1 style="font-size:clamp(26px,5vw,40px)">Как проверить, есть ли в фото или видео скрытые ИИ-метаданные</h1>
+<p>Перед публикацией полезно знать, что спрятано внутри фото или видео. Во многих файлах есть пометка о том, что использовался ИИ, — Instagram или TikTok могут её прочитать и поставить метку «Информация об ИИ». Вот как заглянуть в файл самому.</p>
+<h2>Что искать</h2>
+<ul>
+<li>C2PA (Content Credentials) — подписанная запись о том, как файл создавали и редактировали. Её часто добавляют ИИ-сервисы и редакторы.</li>
+<li>Поля XMP и IPTC — например, «digital source type» со значением «trained algorithmic media» или название ИИ-программы.</li>
+<li>Теги программ — название приложения, которое последним сохранило файл.</li>
+</ul>
+<h2>Проверка Content Credentials онлайн</h2>
+<ul>
+<li>Откройте в браузере contentcredentials.org/verify и перетащите туда файл. Это бесплатно, сервис сделан Content Authenticity Initiative.</li>
+<li>Если в файле есть C2PA, вы увидите, кто его подписал и какими программами его обрабатывали, иногда с упоминанием ИИ.</li>
+<li>Надпись «No Content Credentials found» значит только, что нет C2PA: пометки в XMP или IPTC внутри всё равно могут быть.</li>
+</ul>
+<h2>Проверка на компьютере</h2>
+<ul>
+<li>Windows: правой кнопкой по файлу → «Свойства» → «Подробно». Там видно название программы и часть описательных полей.</li>
+<li>Mac: откройте файл в «Просмотре» → «Инструменты» → «Показать инспектор», вкладки EXIF и IPTC.</li>
+<li>Полный список всех тегов показывает бесплатная программа ExifTool — в ней видно C2PA, XMP и IPTC целиком.</li>
+</ul>
+<h2>Проверка на телефоне</h2>
+<ul>
+<li>iPhone: откройте фото в «Фото» и смахните вверх или нажмите «i». Видно камеру, дату и приложение, в котором редактировали, но не C2PA.</li>
+<li>Android: в Google Фото смахните фото вверх — откроются сведения; после некоторых правок там видно «Изменено с помощью ИИ».</li>
+<li>Телефон показывает только часть данных, поэтому онлайн-проверка выше полнее.</li>
+</ul>
+<h2>Как очистить файл</h2>
+<ul>
+<li>Отправьте фото или видео в <a href="https://t.me/AIMediaclean_bot?start=blog_ru_checkmeta" style="color:var(--accent)">@AIMediaclean_bot</a> файлом (документом), чтобы Telegram не сжал его.</li>
+<li>Бот удаляет C2PA, XMP, IPTC и теги программ и присылает чистую копию. Её можно проверить снова тем же способом.</li>
+<li>Проверено: после очистки Instagram не поставил метку ни на одно наше фото или видео.</li>
+</ul>
+<h2>Полезно знать</h2>
+<ul>
+<li>Бесплатно, файлы до 50 МБ, поддерживается HEIC, до 4 файлов за раз, 13 языков интерфейса.</li>
+<li>Видео с телефона не перекодируются — качество и HDR остаются прежними.</li>
+<li>Бот не убирает видимые водяные знаки и то, что нарисовано на самом изображении.</li>
+<li>Если контент полностью создан ИИ, правила площадки могут требовать указать это самостоятельно.</li>
+</ul>
+<p><a href="https://t.me/AIMediaclean_bot?start=blog_ru_checkmeta" style="color:var(--accent)">Очистить мой файл →</a></p>
+<p style="margin-top:32px"><a class="btn" href="https://t.me/AIMediaclean_bot?start=blog_ru_checkmeta">Открыть бота в Telegram →</a></p></article>
+<footer><a href="/ru/">Media Clean</a> · <a href="https://t.me/AIMediaclean_bot">@AIMediaclean_bot</a></footer></div></body></html>
