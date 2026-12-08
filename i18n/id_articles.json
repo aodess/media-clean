@@ -1,0 +1,16 @@
+{
+ "lang": "id",
+ "dir": "ltr",
+ "path": "",
+ "btn": "Buka bot di Telegram →",
+ "articles": [
+  {
+   "slug": "unduh-video-tiktok-instagram-tanpa-metadata",
+   "start": "blog_id_save",
+   "bot": "MediaCleanSave_bot",
+   "title": "Cara mengunduh video TikTok dan Instagram tanpa metadata tersembunyi",
+   "desc": "Unduh video TikTok atau Instagram lewat tautan di Telegram dan dapatkan file yang sudah dibersihkan dari tag tersembunyi, lengkap dengan laporan apa saja yang dihapus.",
+   "body": "Video yang diunduh dari TikTok atau Instagram sering membawa data tersembunyi di dalam file: nama aplikasi pengedit, komentar, model ponsel, kadang negara perekaman. Kalau video itu kamu unggah ulang, data tersebut ikut terbawa.\n## Apa yang tersimpan di dalam file\n- Tag program dan encoder (misalnya aplikasi yang dipakai untuk mengedit).\n- Komentar dan keterangan teknis.\n- Merek dan model perangkat, kadang juga lokasi atau negara.\n- Tag AI seperti C2PA atau XMP, jika video dibuat atau diedit dengan alat AI.\n## Cara mengunduh yang bersih\n- Buka [@MediaCleanSave_bot](https://t.me/MediaCleanSave_bot?start=blog_id_save) di Telegram dan tekan «Mulai».\n- Tempel tautan video TikTok atau Instagram (postingan harus publik).\n- Bot mengirim video yang sudah dibersihkan dari tag file, plus laporan singkat: apa yang dihapus, perangkat apa yang tercatat, negara apa yang ada di file.\n## Perlu diketahui\n- Bot hanya menghapus tag di dalam file. Logo, tanda air, dan tulisan yang terlihat di video tidak diubah.\n- Tanda tak terlihat yang tertanam di gambar atau suara tidak dicari dan tidak dihapus — tidak adanya tag tidak menjamin hal itu.\n- Akun privat dan beberapa jenis postingan tidak bisa diunduh lewat tautan; dalam kasus itu bot akan memberi tahu kamu.\n- Hormati hak cipta: unggah ulang video orang lain hanya jika kamu punya izin.\n- Untuk membersihkan foto dan video dari ponselmu sendiri, gunakan bot saudaranya [@AIMediaclean_bot](https://t.me/AIMediaclean_bot?start=blog_id_save)."
+  }
+ ]
+}
