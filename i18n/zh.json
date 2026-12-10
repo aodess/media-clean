@@ -98,6 +98,14 @@
    "title": "Instagram 把真实照片标成“AI 信息”怎么办？原因和解决办法",
    "desc": "为什么用手机拍的真实照片也会被标注为 AI，标签来自哪里，以及发布前如何检查和清理文件。",
    "body": "很多人发现：自己拍的真实照片，只是用 AI 功能去掉了路人或调了颜色，发到 Instagram 后却出现了“AI 信息”标签。\n## 标签从哪里来\n- 编辑软件（例如带生成式填充功能的修图工具）会在文件里写入 C2PA 内容凭证或 XMP 记录，说明使用过 AI 功能。\n- 平台读取这些记录后自动加上标签，并不判断改动有多大。\n## 怎么处理\n- 如果照片确实是 AI 生成的，按平台规则保留标注。\n- 如果只是普通修图，可以在发布前清理文件里的技术记录。把照片发给 [@AIMediaclean_bot](https://t.me/AIMediaclean_bot?start=article_zh)，选择 JPEG 或 PNG，机器人会从像素重新生成图片，不带原来的记录，尺寸不缩小。\n- iPhone 的 HEIC 照片也可以直接发送，机器人会转换成 JPEG 或 PNG。\n## 提示\n- 以“文件”方式发送照片效果最好，否则 Telegram 可能先压缩一次。\n- 清理元数据不能保证平台不再标注，平台也可能用其他方式识别 AI 内容。"
+  },
+  {
+   "slug": "zh-download-tiktok-instagram-no-metadata",
+   "start": "blog_zh_save",
+   "bot": "MediaCleanSave_bot",
+   "title": "如何下载 TikTok 和 Instagram 视频，并去掉隐藏的元数据",
+   "desc": "从 TikTok 或 Instagram 下载的视频文件里藏着哪些信息，以及如何用 Telegram 机器人通过链接下载已经清理干净的视频。",
+   "body": "从 TikTok 或 Instagram 下载的视频，文件里常常带着隐藏信息：编辑软件的名称、注释、手机型号，有时还有拍摄国家。如果你再次上传这个视频，这些信息也会一起带过去。\n## 文件里保存了什么\n- 软件和编码器标签（例如用来剪辑的应用）。\n- 注释和技术说明。\n- 设备品牌和型号，有时还有位置或国家。\n- 如果视频是用 AI 工具生成或编辑的，还可能有 C2PA、XMP 等 AI 标记。\n## 如何下载干净的视频\n- 在 Telegram 中打开 [@MediaCleanSave_bot](https://t.me/MediaCleanSave_bot?start=blog_zh_save)，点击“开始”。\n- 粘贴 TikTok 或 Instagram 视频链接（帖子必须是公开的）。\n- 机器人会发回已清除文件标签的视频，并附上简短报告：删除了什么、文件里记录的设备、文件里出现的国家。\n## 你需要知道\n- 机器人只删除文件内部的标签。视频画面里能看到的标志、水印和文字不会被修改。\n- 嵌在画面或声音里的隐形水印不会被检测或删除——没有标签并不代表没有这类水印。\n- 私密账号和部分类型的帖子无法通过链接下载，遇到这种情况机器人会告诉你。\n- 请尊重版权：只有在获得许可时才转发他人的视频。\n- 如果要清理你自己手机里的照片和视频，请使用姊妹机器人 [@AIMediaclean_bot](https://t.me/AIMediaclean_bot?start=blog_zh_save)。"
   }
  ]
 }
