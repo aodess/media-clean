@@ -1,0 +1,15 @@
+{
+ "lang": "vi",
+ "dir": "ltr",
+ "path": "",
+ "btn": "Mở bot trên Telegram →",
+ "articles": [
+  {
+   "slug": "go-nhan-thong-tin-ve-ai-instagram",
+   "start": "blog_vi_label",
+   "title": "Vì sao Instagram gắn nhãn “Thông tin về AI” lên ảnh và video của bạn, và cách xử lý",
+   "desc": "Nhãn AI trên Instagram và TikTok đến từ dữ liệu ẩn bên trong tệp. Bài viết giải thích dữ liệu đó là gì và cách làm sạch ảnh, video bằng bot Telegram trước khi đăng.",
+   "body": "Bạn đăng một tấm ảnh hoặc Reels và dưới tên mình bỗng hiện dòng “Thông tin về AI”. Chuyện này xảy ra không chỉ với nội dung do AI tạo ra, mà cả với ảnh thật chỉ được chỉnh sửa nhẹ trong ứng dụng có công cụ AI.\n## Nhãn đến từ đâu\n- Nhiều ứng dụng chỉnh sửa tự ghi vào tệp thông tin C2PA (Content Credentials) hoặc bản ghi XMP, IPTC cho biết đã dùng công cụ AI.\n- Instagram và TikTok đọc những dữ liệu này khi bạn tải lên và tự động gắn nhãn, không quan tâm bạn sửa nhiều hay ít.\n- Ngoài ra trong tệp còn có tên phần mềm, mẫu điện thoại và các thẻ kỹ thuật khác.\n## Cách làm sạch tệp trước khi đăng\n- Mở [@AIMediaclean_bot](https://t.me/AIMediaclean_bot?start=blog_vi_label) trên Telegram và bấm «Bắt đầu».\n- Gửi ảnh hoặc video dưới dạng tệp (File) để Telegram không nén lại. Có thể gửi tối đa 4 tệp một lần, mỗi tệp đến 50 MB, hỗ trợ cả ảnh HEIC của iPhone.\n- Bot trả lại tệp đã xóa C2PA, XMP, IPTC và thẻ phần mềm. Video quay bằng điện thoại không bị mã hóa lại nên giữ nguyên chất lượng và HDR.\n- Nếu muốn, bạn có thể bật làm mờ vùng nhạy cảm hoặc che một dải phần trên khuôn mặt (từ trán đến mũi) bằng hai ô đánh dấu.\n## Kết quả thực tế\n- Chúng tôi đã thử: sau khi làm sạch, Instagram không gắn nhãn lên bất kỳ ảnh hay video nào của chúng tôi.\n- Tuy vậy không ai có thể đảm bảo 100%: nền tảng có thể dùng cách khác để nhận biết nội dung AI. Nếu ảnh thật sự do AI tạo ra, hãy công khai theo quy định của nền tảng.\n- Bot không xóa logo hay hình mờ nhìn thấy được trên ảnh.\n## Những điều nên biết\n- Bot miễn phí, giao diện có 33 ngôn ngữ, trong đó có tiếng Việt. Mỗi ngày có giới hạn số tệp.\n- Muốn kiểm tra kết quả, hãy mở tệp trong một trình xem siêu dữ liệu trước và sau khi làm sạch."
+  }
+ ]
+}
