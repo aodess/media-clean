@@ -1,0 +1,15 @@
+{
+ "lang": "nl",
+ "dir": "ltr",
+ "path": "",
+ "btn": "Open de bot in Telegram →",
+ "articles": [
+  {
+   "slug": "ai-label-instagram-verwijderen",
+   "start": "blog_nl_label",
+   "title": "Waarom Instagram het label ‘AI-info’ op je foto’s en video’s zet en wat je vóór het posten kunt doen",
+   "desc": "Het AI-label op Instagram en TikTok kan komen door onzichtbare metadata in het bestand. Wat dat is en hoe je het met een Telegram-bot verwijdert voordat je post.",
+   "body": "Je plaatst een foto of reel en onder je naam staat ineens ‘AI-info’? Dat gebeurt niet alleen bij content die met AI is gemaakt, maar ook bij gewone foto’s van je telefoon of foto’s die je licht hebt bewerkt in een app met AI-functies.\n## Waar komt het label vandaan\nInstagram en TikTok lezen ook de verborgen gegevens in het bestand (metadata).\n- C2PA (Content Credentials): een registratie van de tools waarmee het bestand is gemaakt of bewerkt.\n- XMP en IPTC: kunnen een veld bevatten dat ‘gemaakt met AI’ aangeeft.\n- Softwaretags: de naam van de bewerkingsapp of encoder.\nBeeldgeneratoren en sommige bewerkingsapps schrijven die informatie automatisch weg. Zo gaat het ongemerkt mee online en verschijnt het label.\n## Zo verwijder je metadata vóór het posten\n- Open [@AIMediaclean_bot](https://t.me/AIMediaclean_bot?start=blog_nl_label) in Telegram en tik op ‘Start’.\n- Stuur een foto of video: tot 4 bestanden tegelijk, maximaal 50 MB per bestand, ook HEIC-foto’s van een iPhone.\n- De bot stuurt het bestand terug zonder C2PA, XMP, IPTC en softwaretags. Video’s van je telefoon worden niet opnieuw gecodeerd, dus kwaliteit en HDR blijven behouden.\n- Als je wilt, kun je met twee vinkjes intieme zones of het bovenste deel van het gezicht (van voorhoofd tot neus) vervagen.\n## Goed om te weten\n- Getest: na het opschonen zette Instagram op geen enkele van onze foto’s of video’s een label. Platforms kunnen hun regels wel aanpassen, dus het is geen garantie.\n- Zichtbare logo’s en watermerken blijven staan: de bot werkt alleen met verborgen gegevens in het bestand.\n- Plaats je werk dat met AI is gemaakt? Vermeld dat dan zelf volgens de regels van het platform.\n- Gratis te gebruiken (er geldt een daglimiet voor het aantal bestanden). De interface is beschikbaar in 33 talen, waaronder Nederlands."
+  }
+ ]
+}

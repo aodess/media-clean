@@ -1,0 +1,15 @@
+{
+ "lang": "it",
+ "dir": "ltr",
+ "path": "",
+ "btn": "Apri il bot su Telegram →",
+ "articles": [
+  {
+   "slug": "rimuovere-etichetta-ia-instagram",
+   "start": "blog_it_label",
+   "title": "Perché Instagram mette l’etichetta “Info sull’IA” su foto e video e cosa fare prima di pubblicare",
+   "desc": "L’etichetta IA su Instagram e TikTok può dipendere da metadati invisibili dentro il file. Ecco cosa sono e come rimuoverli con un bot Telegram prima di pubblicare.",
+   "body": "Hai pubblicato una foto o un reel e sotto il tuo nome è comparsa la scritta “Info sull’IA”? Succede non solo con contenuti generati dall’IA, ma anche con normali foto scattate col telefono o appena ritoccate con un’app che ha funzioni di IA.\n## Da dove arriva l’etichetta\nInstagram e TikTok leggono anche i dati nascosti dentro il file (metadati).\n- C2PA (Content Credentials): la registrazione degli strumenti usati per creare o modificare il file.\n- XMP e IPTC: possono contenere un campo che indica “generato con IA”.\n- Tag del software: il nome dell’app di editing o dell’encoder.\nI generatori di immagini e alcune app di editing scrivono queste informazioni in automatico. Finiscono online a tua insaputa e fanno scattare l’etichetta.\n## Come eliminare i metadati prima di pubblicare\n- Apri [@AIMediaclean_bot](https://t.me/AIMediaclean_bot?start=blog_it_label) su Telegram e tocca «Avvia».\n- Invia una foto o un video: fino a 4 file alla volta, massimo 50 MB ciascuno, anche foto HEIC dell’iPhone.\n- Il bot ti restituisce il file senza C2PA, XMP, IPTC e tag del software. I video girati col telefono non vengono ricodificati, quindi qualità e HDR restano invariati.\n- Se vuoi, con due spunte puoi sfocare le parti intime o la parte alta del viso (dalla fronte al naso).\n## Da sapere\n- Verificato: dopo la pulizia Instagram non ha messo l’etichetta su nessuna delle nostre foto o video. Le regole delle piattaforme però possono cambiare, quindi non è una garanzia.\n- Loghi e filigrane visibili non vengono rimossi: il bot lavora solo sui dati nascosti nel file.\n- Se pubblichi contenuti creati con l’IA, segnalali tu secondo le regole di ogni piattaforma.\n- È gratuito (c’è un limite di file al giorno). L’interfaccia è disponibile in 33 lingue, italiano compreso."
+  }
+ ]
+}

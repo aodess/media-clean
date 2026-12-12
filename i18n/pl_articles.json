@@ -1,0 +1,15 @@
+{
+ "lang": "pl",
+ "dir": "ltr",
+ "path": "",
+ "btn": "Otwórz bota w Telegramie →",
+ "articles": [
+  {
+   "slug": "usunac-etykiete-ai-instagram",
+   "start": "blog_pl_label",
+   "title": "Dlaczego Instagram oznacza zdjęcia i filmy etykietą „Informacje o AI” i co zrobić przed publikacją",
+   "desc": "Etykieta AI na Instagramie i TikToku może wynikać z niewidocznych metadanych w pliku. Wyjaśniamy, czym są i jak usunąć je botem w Telegramie przed publikacją.",
+   "body": "Wrzuciłeś zdjęcie albo rolkę, a pod twoją nazwą pojawił się napis „Informacje o AI”? Dzieje się tak nie tylko z treściami wygenerowanymi przez AI, ale też ze zwykłymi zdjęciami z telefonu albo lekko poprawionymi w aplikacji z funkcjami AI.\n## Skąd się bierze etykieta\nInstagram i TikTok odczytują też ukryte dane zapisane w pliku (metadane).\n- C2PA (Content Credentials): zapis narzędzi użytych do stworzenia lub edycji pliku.\n- XMP i IPTC: mogą zawierać pole oznaczające „wygenerowane przez AI”.\n- Tagi programu: nazwa aplikacji do edycji lub enkodera.\nGeneratory obrazów i część aplikacji do edycji dopisują te informacje automatycznie. Trafiają do sieci bez twojej wiedzy i wywołują etykietę.\n## Jak usunąć metadane przed publikacją\n- Otwórz [@AIMediaclean_bot](https://t.me/AIMediaclean_bot?start=blog_pl_label) w Telegramie i naciśnij „Start”.\n- Wyślij zdjęcie lub film: do 4 plików naraz, do 50 MB każdy, także zdjęcia HEIC z iPhone’a.\n- Bot odeśle plik bez C2PA, XMP, IPTC i tagów programu. Filmy nagrane telefonem nie są ponownie kodowane, więc jakość i HDR zostają bez zmian.\n- Jeśli chcesz, dwoma zaznaczeniami możesz rozmyć miejsca intymne albo górną część twarzy (od czoła do nosa).\n## Warto wiedzieć\n- Sprawdzone: po czyszczeniu Instagram nie dodał etykiety do żadnego naszego zdjęcia ani filmu. Zasady platform mogą się jednak zmienić, więc to nie jest gwarancja.\n- Widoczne logo i znaki wodne nie znikają — bot zajmuje się tylko ukrytymi danymi w pliku.\n- Jeśli publikujesz treści stworzone przez AI, oznacz je sam zgodnie z zasadami danej platformy.\n- Bot jest darmowy (obowiązuje dzienny limit plików). Interfejs działa w 33 językach, w tym po polsku."
+  }
+ ]
+}
