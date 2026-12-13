@@ -1,0 +1,15 @@
+{
+ "lang": "ms",
+ "dir": "ltr",
+ "path": "",
+ "btn": "Buka bot di Telegram →",
+ "articles": [
+  {
+   "slug": "buang-label-ai-instagram",
+   "start": "blog_ms_label",
+   "title": "Kenapa Instagram letak label “Maklumat AI” pada foto dan video anda — dan apa boleh dibuat sebelum muat naik",
+   "desc": "Label AI di Instagram dan TikTok kadang-kadang muncul kerana metadata tersembunyi dalam fail. Ketahui apa puncanya dan cara membuangnya sebelum siar melalui bot Telegram.",
+   "body": "Pernah muat naik foto atau Reels, kemudian nampak tulisan “Maklumat AI” di bawah nama anda? Label ini bukan sahaja muncul pada kandungan yang dijana AI. Ia juga boleh terlekat pada foto biasa dari telefon atau gambar yang sedikit disunting dengan aplikasi yang ada ciri AI.\n## Dari mana datangnya label ini\nInstagram dan TikTok turut membaca data tersembunyi di dalam fail (metadata):\n- C2PA (Content Credentials): rekod alat yang digunakan untuk mencipta atau menyunting fail.\n- XMP dan IPTC: boleh mengandungi medan yang bermaksud “dijana oleh AI”.\n- Tag perisian: nama aplikasi suntingan atau pengekod.\nPerkhidmatan penjana imej dan sesetengah aplikasi suntingan menulis maklumat ini secara automatik. Anda mungkin tidak sedar, tetapi data itu ikut dimuat naik bersama fail dan boleh mencetuskan label.\n## Cara membuang metadata sebelum menyiarkan\n- Buka [@AIMediaclean_bot](https://t.me/AIMediaclean_bot?start=blog_ms_label) di Telegram dan tekan “Mula”.\n- Hantar foto atau video. Sehingga 4 fail sekali hantar, setiap fail hingga 50 MB; foto HEIC dari iPhone juga boleh.\n- Bot memulangkan fail tanpa C2PA, XMP, IPTC dan tag perisian. Video yang dirakam dengan telefon tidak dikod semula, jadi kualiti dan HDR kekal.\n- Jika mahu, dengan dua tanda semak anda boleh mengaburkan bahagian badan yang terdedah atau bahagian atas muka (dari dahi hingga hidung).\n## Perkara yang perlu anda tahu\n- Kami sudah uji: selepas dibersihkan, Instagram tidak meletakkan label pada satu pun foto atau video kami. Namun cara platform menilai boleh berubah, jadi hasilnya tidak dijamin.\n- Logo atau tera air yang kelihatan tidak dibuang. Bot hanya mengendalikan data tersembunyi di dalam fail.\n- Jika anda menyiarkan karya yang dijana AI, labelkannya sendiri mengikut peraturan setiap platform.\n- Percuma (ada had bilangan fail sehari). Antara muka tersedia dalam 33 bahasa, termasuk Bahasa Melayu."
+  }
+ ]
+}
