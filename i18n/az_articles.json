@@ -1,0 +1,15 @@
+{
+ "lang": "az",
+ "dir": "ltr",
+ "path": "",
+ "btn": "Botu Telegram-da aç →",
+ "articles": [
+  {
+   "slug": "instagram-ai-etiketini-silmek",
+   "start": "blog_az_label",
+   "title": "Instagram niyə foto və videolarınıza “Sİ məlumatı” etiketi qoyur və paylaşmadan əvvəl nə etmək olar",
+   "desc": "Instagram və TikTok-da Sİ etiketi bəzən faylın içindəki gizli metadata üzündən çıxır. Səbəbini və paylaşmadan əvvəl onu Telegram botu ilə necə silməyi öyrənin.",
+   "body": "Foto və ya Reels paylaşmısınız, sonra adınızın altında “Sİ məlumatı” yazısını görmüsünüz? Bu etiket təkcə süni intellektlə yaradılmış məzmuna qoyulmur. Telefonla çəkilmiş adi foto və ya Sİ funksiyası olan proqramda azca redaktə edilmiş şəkil də bu etiketi ala bilər.\n## Etiket haradan gəlir\nInstagram və TikTok faylın içindəki gizli məlumatları (metadata) da oxuyur:\n- C2PA (Content Credentials): faylın hansı alətlə yaradıldığı və ya redaktə edildiyi haqqında qeyd.\n- XMP və IPTC: “Sİ ilə yaradılıb” mənasını verən sahələr ola bilər.\n- Proqram teqləri: redaktə proqramının və ya enkoderin adı.\nŞəkil generatorları və bəzi redaktə proqramları bu məlumatı avtomatik yazır. Siz bunu görmürsünüz, amma fayl yüklənəndə o da gedir və etiketə səbəb ola bilər.\n## Paylaşmadan əvvəl metadata necə silinir\n- Telegram-da [@AIMediaclean_bot](https://t.me/AIMediaclean_bot?start=blog_az_label) botunu açın və “Başla” düyməsini basın.\n- Foto və ya video göndərin. Bir dəfəyə 4 fayla qədər, hər biri 50 MB-a qədər; iPhone-un HEIC fotoları da olar.\n- Bot faylı C2PA, XMP, IPTC və proqram teqləri olmadan geri qaytarır. Telefonla çəkilmiş videolar yenidən kodlaşdırılmır, ona görə keyfiyyət və HDR qalır.\n- İstəsəniz, iki qeyd işarəsi ilə açıq bədən hissələrini və ya üzün yuxarı hissəsini (alından buruna qədər) bulanıqlaşdıra bilərsiniz.\n## Bilməli olduqlarınız\n- Yoxlamışıq: təmizləmədən sonra Instagram bizim heç bir foto və ya videomuza etiket qoymadı. Amma platformaların qaydaları dəyişə bilər, ona görə nəticəyə zəmanət verilmir.\n- Görünən loqolar və su nişanları silinmir. Bot yalnız faylın içindəki gizli məlumatlarla işləyir.\n- Süni intellektlə yaradılmış işi paylaşırsınızsa, onu platformanın qaydalarına uyğun özünüz qeyd edin.\n- Pulsuzdur (gündəlik fayl limiti var). İnterfeys 33 dildədir, Azərbaycan dili də daxil."
+  }
+ ]
+}
