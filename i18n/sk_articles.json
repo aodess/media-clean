@@ -1,0 +1,15 @@
+{
+ "lang": "sk",
+ "dir": "ltr",
+ "path": "",
+ "btn": "Otvoriť bota v Telegrame →",
+ "articles": [
+  {
+   "slug": "stiahnut-video-tiktok-instagram-bez-metadat",
+   "start": "blog_sk_save",
+   "title": "Ako stiahnuť video z TikToku a Instagramu bez skrytých metadát",
+   "desc": "Videá stiahnuté z TikToku a Instagramu môžu niesť skryté údaje: použitú aplikáciu, model telefónu, niekedy aj krajinu. Ukážeme, ako ich stiahnuť čisté cez bota v Telegrame.",
+   "body": "Videá stiahnuté z TikToku alebo Instagramu si často nesú skryté údaje uložené priamo v súbore: názov aplikácie, v ktorej sa upravovali, komentáre, model telefónu a niekedy aj krajinu, kde sa natáčali. Keď video zverejníte znova, všetko to ide s ním.\n## Čo sa v súbore skrýva\n- Značky programu a enkodéra (napríklad aplikácia, v ktorej sa video strihalo).\n- Komentáre a technické popisy.\n- Značka a model zariadenia, niekedy poloha alebo krajina.\n- Značky umelej inteligencie ako C2PA alebo XMP, ak video vzniklo alebo bolo upravené nástrojmi AI.\n## Ako stiahnuť video čisté\n- Otvorte v Telegrame [@MediaCleanSave_bot](https://t.me/MediaCleanSave_bot?start=blog_sk_save) a stlačte „Spustiť“.\n- Pošlite odkaz na video z TikToku alebo Instagramu (príspevok musí byť verejný).\n- Bot vám pošle video bez značiek v súbore a s krátkym prehľadom: čo sa vymazalo a aké zariadenie a krajina boli v súbore zapísané.\n## Dobré vedieť\n- Bot maže len značky vnútri súboru. Logá, vodoznaky a texty viditeľné v obraze zostávajú bez zmeny.\n- Neviditeľné značky vložené priamo do obrazu alebo zvuku bot nehľadá ani nemaže; to, že chýbajú značky v súbore, ešte neznamená, že chýbajú aj tie.\n- Súkromné účty a niektoré typy príspevkov sa cez odkaz stiahnuť nedajú; bot vám to v takom prípade oznámi.\n- Rešpektujte autorské práva: cudzie videá zverejňujte len so súhlasom autora.\n- Na fotky a videá z vlastného telefónu použite bratského bota [@AIMediaclean_bot](https://t.me/AIMediaclean_bot?start=blog_sk_save)."
+  }
+ ]
+}
