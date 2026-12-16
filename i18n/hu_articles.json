@@ -1,0 +1,15 @@
+{
+ "lang": "hu",
+ "dir": "ltr",
+ "path": "",
+ "btn": "Bot megnyitása a Telegramban →",
+ "articles": [
+  {
+   "slug": "tiktok-instagram-video-letoltes-metaadatok-nelkul",
+   "start": "blog_hu_save",
+   "title": "Hogyan tölts le TikTok- és Instagram-videót rejtett metaadatok nélkül",
+   "desc": "A TikTokról és Instagramról letöltött videókban rejtett adatok lehetnek: a használt alkalmazás, a telefon típusa, néha az ország. Megmutatjuk, hogyan töltheted le őket tisztán egy Telegram-bottal.",
+   "body": "A TikTokról vagy Instagramról letöltött videók gyakran rejtett adatokat hordoznak magában a fájlban: a szerkesztő alkalmazás nevét, megjegyzéseket, a telefon típusát, néha azt az országot is, ahol felvették. Ha a videót újra közzéteszed, mindez vele megy.\n## Mi rejtőzik a fájlban\n- Program- és kódolócímkék (melyik alkalmazás készítette vagy szerkesztette).\n- XMP- és C2PA-adatok (Content Credentials), amelyek a szerkesztés menetét és az AI-eszközök használatát rögzíthetik.\n- Leírások, megjegyzések, eszköz- és helyadatok.\nEzeket nem látod, de egy platform vagy bárki, aki megnyitja a fájlt, kiolvashatja.\n## Letöltés tisztán, egy lépésben\n- Nyisd meg a Telegramban a [@MediaCleanSave_bot](https://t.me/MediaCleanSave_bot?start=blog_hu_save) botot, és nyomd meg a «Start» gombot.\n- Küldd el a TikTok- vagy Instagram-videó linkjét.\n- A bot letölti a videót, eltávolítja belőle a rejtett metaadatokat, és rövid jelentést küld arról, mit talált és mit törölt.\n## Jó tudni\n- A bot csak a fájl belsejében lévő rejtett adatokkal dolgozik: a látható logókat és vízjeleket nem távolítja el.\n- Csak olyan videót tölts le és ossz meg újra, amelyhez jogod van, vagy amelynek szerzője ezt engedi.\n- Ha saját fotóidat vagy telefonnal készült videóidat szeretnéd megtisztítani posztolás előtt, arra a testvérbot, a [@AIMediaclean_bot](https://t.me/AIMediaclean_bot?start=blog_hu_save) való.\n"
+  }
+ ]
+}
