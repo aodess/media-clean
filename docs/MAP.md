@@ -19,6 +19,7 @@
 | Главная EN · RU | `public/index.html` · `public/ru/index.html` — прямо в HTML | стили из `public/index.html` берут статьи и страницы ZH/AR при следующей сборке |
 | Главная ZH · AR | `i18n/zh.json` · `i18n/ar.json` → `python3 build_i18n.py` | HTML в `public/zh`, `public/ar` руками не править: перезапишется |
 | Новая статья | запись в `articles` файла `i18n/<язык>_articles.json` (`slug`, `start`, `title`, `desc`, `body`; образец — последняя запись того же файла, `start` вида `blog_<язык>_<тема>`; статья про скачивание — обязательно `"bot": "MediaCleanSave_bot"`, иначе кнопка ведёт не в того бота) → `python3 build_i18n.py \| tail -c 200` | страница в `public/blog/` и строка в карте сайта — сами. Новый язык — ещё и в список языков в `build_i18n.py` |
+| Список всех статей `/blog/all` | собирает `build_i18n.py` из `i18n/*` сам; названия языков — словарь `names` там же (новый язык — добавить) | ссылка внизу каждой статьи |
 | Исправить статью | найти: `grep -ln '<slug>' i18n/*.json build_blog.py` → править источник → собрать | одна страница |
 | Первые русские статьи | `articles/a1.md`–`a7.md`, заголовки в `build_blog.py` | **после `build_blog.py` сразу запускать `build_i18n.py`**: первый стирает из карты сайта все статьи блога, второй возвращает |
 | Политика · 404 | `public/privacy/index.html` · `public/404.html` | — |

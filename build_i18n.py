@@ -90,7 +90,7 @@ def article(d, a):
 <article><h1 style="font-size:clamp(26px,5vw,40px)">{e(a['title'])}</h1>
 {body(a['body'])}
 <p style="margin-top:32px"><a class="btn" href="{bot}">{e(d['btn'])}</a></p></article>
-<footer><a href="/{d['path']}/">Media Clean</a> · <a href="https://t.me/AIMediaclean_bot">@AIMediaclean_bot</a></footer></div></body></html>
+<footer><a href="/{d['path']}/">Media Clean</a> · <a href="https://t.me/AIMediaclean_bot">@AIMediaclean_bot</a> · <a href="/blog/all">Blog</a></footer></div></body></html>
 '''
 
 urls = []
@@ -111,6 +111,23 @@ for code in ('ru', 'en', 'pt', 'uz', 'he', 'uk', 'es', 'de', 'fr', 'tr', 'th', '
         page = article(d, a).replace('href="//"', 'href="/"')
         open(f'public/blog/{a["slug"]}.html', 'w').write(page)
         urls.append('/blog/' + a['slug'])
+
+# /blog/all: every article in every language, so people and search engines can reach them.
+names = {'en': 'English', 'ru': 'Русский', 'zh': '中文', 'ar': 'العربية', 'pt': 'Português', 'uz': 'O‘zbekcha', 'he': 'עברית', 'uk': 'Українська',
+         'es': 'Español', 'de': 'Deutsch', 'fr': 'Français', 'tr': 'Türkçe', 'th': 'ไทย', 'hi': 'हिन्दी', 'id': 'Bahasa Indonesia', 'vi': 'Tiếng Việt',
+         'ja': '日本語', 'ko': '한국어', 'it': 'Italiano', 'pl': 'Polski', 'nl': 'Nederlands', 'fa': 'فارسی', 'kk': 'Қазақша', 'ms': 'Bahasa Melayu',
+         'ro': 'Română', 'az': 'Azərbaycanca', 'cs': 'Čeština', 'bn': 'বাংলা', 'sk': 'Slovenčina', 'ur': 'اردو', 'hu': 'Magyar', 'my': 'မြန်မာ', 'ka': 'ქართული'}
+lst = ''
+for code in names:
+    d = json.load(open(f'i18n/{code}.json' if code in ('zh', 'ar') else f'i18n/{code}_articles.json'))
+    lst += f'<section lang="{d["lang"]}" dir="{d["dir"]}"><h2>{names[code]}</h2><ul>' + ''.join(
+        f'<li><a href="/blog/{a["slug"]}">{e(a["title"])}</a></li>' for a in d['articles']) + '</ul></section>\n'
+open('public/blog/all.html', 'w').write(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Media Clean blog — all articles by language</title><meta name="description" content="All Media Clean articles about AI labels and hidden photo and video metadata, by language.">
+<link rel="canonical" href="__SITE__/blog/all"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}section h2{{font-size:22px;margin-top:28px}}section a{{color:var(--accent)}}section li{{margin:8px 0}}</style></head>
+<body><div class="wrap"><nav><a href="/">✨ Media Clean</a></nav><h1>Blog</h1>
+{lst}<footer><a href="/">Media Clean</a> · <a href="https://t.me/AIMediaclean_bot">@AIMediaclean_bot</a></footer></div></body></html>''')
+urls.append('/blog/all')
 
 # hreflang on the EN/RU landings
 for f in ('public/index.html', 'public/ru/index.html'):

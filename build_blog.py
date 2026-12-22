@@ -43,7 +43,7 @@ idx=f'''<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="v
 <title>Блог Media Clean — метаданные фото и видео</title><meta name="description" content="Статьи о метаданных фото и видео: геолокация, EXIF, метки ИИ, очистка файлов.">
 <link rel="canonical" href="__SITE__/blog/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta property="og:image" content="__SITE__/og.png"><style>{CSS}</style></head>
 <body><div class="wrap"><nav><a href="/ru/">✨ Media Clean</a><a href="/">English</a></nav><h1>Блог</h1>{lis}
-<footer><a href="https://t.me/AIMediaclean_bot?start=blog">@AIMediaclean_bot</a></footer></div></body></html>'''
+<footer><a href="/blog/all">Статьи на других языках</a> · <a href="https://t.me/AIMediaclean_bot?start=blog">@AIMediaclean_bot</a></footer></div></body></html>'''
 open('public/blog/index.html','w').write(idx)
 sm=open('public/sitemap.xml').read()
 sm=re.sub(r'<url><loc>__SITE__/blog.*?</url>\n?','',sm,flags=re.S)
