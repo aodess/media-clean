@@ -74,7 +74,7 @@ def landing(d):
 <h2>{e(d['nav_blog'])}</h2>
 <ul>{arts}</ul>
 <p style="margin-top:36px"><a class="btn" href="{bot}">{e(d['btn2'])}</a></p>
-<footer>© Media Clean · <a href="https://t.me/AIMediaclean_bot">@AIMediaclean_bot</a> · {LINKS}</footer>
+<footer>© Media Clean · <a href="https://t.me/AIMediaclean_bot">@AIMediaclean_bot</a> · {LINKS} · <a href="https://multiodix.com/">Multiodix</a></footer>
 </div>
 </body>
 </html>
@@ -90,7 +90,7 @@ def article(d, a):
 <article><h1 style="font-size:clamp(26px,5vw,40px)">{e(a['title'])}</h1>
 {body(a['body'])}
 <p style="margin-top:32px"><a class="btn" href="{bot}">{e(d['btn'])}</a></p></article>
-<footer><a href="/{d['path']}/">Media Clean</a> · <a href="https://t.me/AIMediaclean_bot">@AIMediaclean_bot</a> · <a href="/blog/all">Blog</a></footer></div></body></html>
+<footer><a href="/{d['path']}/">Media Clean</a> · <a href="https://t.me/AIMediaclean_bot">@AIMediaclean_bot</a> · <a href="/blog/all">Blog</a> · <a href="https://multiodix.com/">Multiodix</a></footer></div></body></html>
 '''
 
 urls = []
@@ -126,7 +126,7 @@ open('public/blog/all.html', 'w').write(f'''<!doctype html><html lang="en"><head
 <title>Media Clean blog — all articles by language</title><meta name="description" content="All Media Clean articles about AI labels and hidden photo and video metadata, by language.">
 <link rel="canonical" href="__SITE__/blog/all"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}section h2{{font-size:22px;margin-top:28px}}section a{{color:var(--accent)}}section li{{margin:8px 0}}</style></head>
 <body><div class="wrap"><nav><a href="/">✨ Media Clean</a></nav><h1>Blog</h1>
-{lst}<footer><a href="/">Media Clean</a> · <a href="https://t.me/AIMediaclean_bot">@AIMediaclean_bot</a></footer></div></body></html>''')
+{lst}<footer><a href="/">Media Clean</a> · <a href="https://t.me/AIMediaclean_bot">@AIMediaclean_bot</a> · <a href="https://multiodix.com/">Multiodix</a></footer></div></body></html>''')
 urls.append('/blog/all')
 
 # hreflang on the EN/RU landings
