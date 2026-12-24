@@ -35,8 +35,14 @@ function send(res, code, body, type, extra = {}) {
 
 http
   .createServer((req, res) => {
-    const url = new URL(req.url, 'http://x');
-    let p = decodeURIComponent(url.pathname);
+    let url, p;
+    try {
+      url = new URL(req.url, 'http://x');
+      p = decodeURIComponent(url.pathname);
+    } catch (e) {
+      return send(res, 400, 'bad request', TYPES['.txt']);
+    }
+    if (p.includes('\0')) return send(res, 400, 'bad request', TYPES['.txt']);
     if (p === '/healthz') return send(res, 200, 'ok', TYPES['.txt']);
     if (p.includes('..')) return send(res, 400, 'bad request', TYPES['.txt']);
     // Keep mask assets in Git, but temporarily disable the public catalogue and old links.
