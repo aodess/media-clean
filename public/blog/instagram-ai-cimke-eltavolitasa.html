@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="hu" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miért teszi ki az Instagram az „MI-információ” címkét a fotóidra és videóidra, és mit tehetsz közzététel előtt — Media Clean</title>
+<meta name="description" content="Az MI-címke az Instagramon és a TikTokon egy sima telefonos fotón is megjelenhet. Elmagyarázzuk, honnan jön, és hogyan törölheted a rejtett metaadatokat egy Telegram-bottal.">
+<link rel="canonical" href="__SITE__/blog/instagram-ai-cimke-eltavolitasa">
+
+<meta property="og:type" content="website"><meta property="og:title" content="Miért teszi ki az Instagram az „MI-információ” címkét a fotóidra és videóidra, és mit tehetsz közzététel előtt — Media Clean">
+<meta property="og:description" content="Az MI-címke az Instagramon és a TikTokon egy sima telefonos fotón is megjelenhet. Elmagyarázzuk, honnan jön, és hogyan törölheted a rejtett metaadatokat egy Telegram-bottal."><meta property="og:url" content="__SITE__/blog/instagram-ai-cimke-eltavolitasa">
+<meta property="og:image" content="__SITE__/og.png"><meta property="og:locale" content="hu">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#06122b">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Miért teszi ki az Instagram az „MI-információ” címkét a fotóidra és videóidra, és mit tehetsz közzététel előtt", "inLanguage": "hu", "author": {"@type": "Organization", "name": "Media Clean"}, "datePublished": "2026-11-09", "mainEntityOfPage": "__SITE__/blog/instagram-ai-cimke-eltavolitasa"}</script>
+<style>
+:root{--bg:#06122b;--card:#0d1f45;--text:#eaf1ff;--muted:#9bb0d6;--accent:#2fd6c0;--accent2:#3b82f6}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:radial-gradient(1200px 600px at 70% -10%,#12306e 0%,var(--bg) 60%);color:var(--text)}
+.wrap{max-width:860px;margin:0 auto;padding:24px 20px 64px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:8px 0 32px;font-weight:600}
+nav a{color:var(--muted);text-decoration:none;font-size:15px}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.1;margin:0 0 16px}
+h2{font-size:26px;margin:48px 0 16px}
+p.lead{font-size:20px;color:var(--muted);margin:0 0 28px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#04122a;font-weight:700;padding:16px 28px;border-radius:14px;text-decoration:none;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid #1c3466;border-radius:16px;padding:20px}
+.card b{display:block;color:var(--accent);font-size:15px;margin-bottom:6px}
+details{background:var(--card);border:1px solid #1c3466;border-radius:14px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--muted);margin:10px 0 0}
+footer{margin-top:56px;color:var(--muted);font-size:14px}
+footer a{color:var(--muted)}
+article p,article li{color:#cfdcf5}article h2{font-size:24px}article{max-width:720px}</style>
+</head>
+<body><div class="wrap"><nav><a href="/">✨ Media Clean</a></nav>
+<article><h1 style="font-size:clamp(26px,5vw,40px)">Miért teszi ki az Instagram az „MI-információ” címkét a fotóidra és videóidra, és mit tehetsz közzététel előtt</h1>
+<p>Feltöltöttél egy fotót vagy Reelst, és a neved alatt megjelent az „MI-információ” felirat? Ezt a címkét nem csak a mesterséges intelligenciával készült tartalom kapja. Megjelenhet egy hétköznapi telefonos fotón is, vagy egy olyan képen, amelyet csak kicsit javítottál egy MI-funkciós alkalmazásban.</p>
+<h2>Honnan jön a címke</h2>
+<p>Az Instagram és a TikTok a fájl belsejében lévő rejtett adatokat (metaadatokat) is beolvassa:</p>
+<ul>
+<li>C2PA (Content Credentials): feljegyzés arról, milyen eszközzel készült vagy módosult a fájl.</li>
+<li>XMP és IPTC: tartalmazhatnak „MI-vel készült” jelentésű mezőt.</li>
+<li>Programcímkék: a szerkesztő vagy a kódoló neve.</li>
+</ul>
+<p>A képgenerátorok és egyes szerkesztők ezeket az adatokat automatikusan beírják. Te nem látod őket, de feltöltéskor a fájllal együtt utaznak, és kiválthatják a címkét.</p>
+<h2>Hogyan ellenőrizd</h2>
+<p>Nyisd meg a fájlt bármilyen EXIF-nézegetőben, és keress olyan mezőket, mint c2pa, DigitalSourceType vagy a program neve. Ha vannak ilyenek, a platform MI-tartalomnak jelölheti a fájlt.</p>
+<h2>Hogyan töröld a metaadatokat közzététel előtt</h2>
+<ul>
+<li>Nyisd meg a Telegramban a <a href="https://t.me/AIMediaclean_bot?start=blog_hu_label" style="color:var(--accent)">@AIMediaclean_bot</a> botot, és koppints az „Indítás” gombra.</li>
+<li>Küldd el a fotót vagy videót. Egyszerre legfeljebb 4 fájlt, egyenként 50 MB-ig; az iPhone HEIC fotói is működnek.</li>
+<li>A bot visszaküldi a fájlt C2PA, XMP, IPTC és programcímkék nélkül. A telefonnal felvett videókat nem kódolja újra, így a minőség és a HDR megmarad.</li>
+<li>Ha szeretnéd, két jelölőnégyzettel elhomályosíthatod az intim területeket vagy az arc felső részét (a homloktól az orrig).</li>
+</ul>
+<h2>Jó tudni</h2>
+<ul>
+<li>Kipróbáltuk: tisztítás után az Instagram egyetlen fotónkra és videónkra sem tett címkét. A platformok szabályai azonban változhatnak, ezért az eredményt nem garantáljuk.</li>
+<li>A látható logókat és vízjeleket a bot nem törli, csak a fájl belsejében lévő rejtett adatokkal dolgozik.</li>
+<li>Ha MI-vel készült munkát teszel közzé, jelöld meg magad a platform szabályai szerint.</li>
+<li>Ingyenes (napi fájlkorláttal). A felület 33 nyelven érhető el, magyarul is.</li>
+</ul>
+<p style="margin-top:32px"><a class="btn" href="https://t.me/AIMediaclean_bot?start=blog_hu_label">Bot megnyitása a Telegramban →</a></p></article>
+<footer><a href="/">Media Clean</a> · <a href="https://t.me/AIMediaclean_bot">@AIMediaclean_bot</a> · <a href="/blog/all">Blog</a> · <a href="https://multiodix.com/">Multiodix</a></footer></div></body></html>
